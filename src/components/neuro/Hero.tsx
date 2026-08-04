@@ -18,15 +18,20 @@ export function Hero() {
       <NeuralBackdrop />
       <FloatingEquations />
 
-      <motion.div style={{ y, opacity: fade }} className="pointer-events-auto absolute inset-0">
+      <motion.div
+        style={{ y, opacity: fade }}
+        className="pointer-events-auto absolute left-1/2 top-1/2 aspect-square w-[min(88vw,640px)] -translate-x-1/2 -translate-y-1/2"
+      >
         {mounted ? (
           <Suspense fallback={null}>
             <BrainScene />
           </Suspense>
         ) : null}
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,var(--background)_18%,transparent_62%)] opacity-80" />
       </motion.div>
 
-      <div className="relative z-10 mx-auto max-w-4xl text-center">
+      <div className="relative z-10 mx-auto max-w-4xl text-center [text-shadow:0_2px_24px_oklch(0.13_0.03_265_/_85%)]">
+
         <motion.div
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
