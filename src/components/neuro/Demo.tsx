@@ -105,6 +105,12 @@ export function Demo() {
                   }}
                 />
                 {fileName ? <p className="mt-4 font-mono text-[11px] text-accent">{fileName}</p> : null}
+                <p className="mt-4 text-[11px] text-muted-foreground">
+                  No recording handy?{" "}
+                  <a href="/sample-eeg.csv" download className="text-accent underline-offset-4 hover:underline">
+                    Download a synthetic 4 s test signal
+                  </a>
+                </p>
               </div>
 
               <label className="mt-5 flex items-center justify-between gap-4 rounded-xl border border-border p-4">
