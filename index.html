@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NeuroSpeak AI — MindWave EEG Word Recognition System</title>
+    <meta name="description" content="A Brain Computer Interface that transforms EEG signals into mathematical representations and recognizes imagined words using signal processing and artificial intelligence." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter+Tight:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <style>
+      body {
+        margin: 0;
+        background-color: #0b0f19;
+        color: #f3f4f6;
+        font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+      }
+      #file-protocol-notice {
+        display: none;
+        min-height: 100vh;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+        box-sizing: border-box;
+        background: radial-gradient(circle at 50% 30%, rgba(14, 165, 233, 0.15), transparent 70%), #0b0f19;
+      }
+      .card {
+        max-width: 540px;
+        width: 100%;
+        background: rgba(17, 24, 39, 0.8);
+        border: 1px solid rgba(56, 189, 248, 0.3);
+        border-radius: 24px;
+        padding: 2.5rem;
+        box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5), 0 0 30px rgba(14, 165, 233, 0.2);
+        backdrop-filter: blur(16px);
+        text-align: center;
+      }
+      .icon {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+      }
+      h2 {
+        font-size: 1.75rem;
+        font-weight: 700;
+        margin: 0 0 0.75rem 0;
+        background: linear-gradient(135deg, #38bdf8, #818cf8);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      p {
+        color: #9ca3af;
+        font-size: 0.95rem;
+        line-height: 1.6;
+        margin: 0 0 1.5rem 0;
+      }
+      .cmd-box {
+        background: rgba(0, 0, 0, 0.5);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 12px;
+        padding: 0.85rem 1.25rem;
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 0.9rem;
+        color: #38bdf8;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 1.5rem;
+      }
+      .btn {
+        display: inline-block;
+        background: linear-gradient(135deg, #0284c7, #6366f1);
+        color: white;
+        text-decoration: none;
+        padding: 0.85rem 2rem;
+        border-radius: 9999px;
+        font-weight: 600;
+        font-size: 0.95rem;
+        transition: transform 0.2s, box-shadow 0.2s;
+        box-shadow: 0 0 20px rgba(2, 132, 199, 0.4);
+      }
+      .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 0 30px rgba(2, 132, 199, 0.6);
+      }
+    </style>
+  </head>
+  <body class="bg-background text-foreground antialiased selection:bg-primary/30 selection:text-primary">
+    <div id="root"></div>
+
+    <div id="file-protocol-notice">
+      <div class="card">
+        <div class="icon">🧠⚡</div>
+        <h2>NeuroSpeak AI — Local Server Required</h2>
+        <p>
+          You opened <code>index.html</code> directly as a local file (<code>file://</code>).
+          Modern React & 3D WebGL applications require a local web server to run ES modules securely.
+        </p>
+        <div class="cmd-box">
+          <span>npm run dev</span>
+          <span style="font-size: 0.75rem; color: #6b7280;">(Run in terminal)</span>
+        </div>
+        <a href="http://localhost:3000/" class="btn">Open http://localhost:3000</a>
+      </div>
+    </div>
+
+    <script>
+      if (window.location.protocol === 'file:') {
+        document.getElementById('file-protocol-notice').style.display = 'flex';
+      }
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
